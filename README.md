@@ -24,3 +24,17 @@ Built with ❤️ by **V4MPIR3** (`muhammadshourov404`)
 git clone https://github.com/muhammadshourov404/v-scan.git
 cd v-scan
 chmod +x vscan.py
+
+
+
+# Help Menu
+python3 vscan.py -h
+
+# Fast scan (Top 30 common ports)
+python3 vscan.py -u scanme.nmap.org
+
+# Scan specific port range with 150 threads
+python3 vscan.py -u scanme.nmap.org -p 1-1000 -T 150
+
+# Save results to a file
+python3 vscan.py -u scanme.nmap.org -o result.txt
